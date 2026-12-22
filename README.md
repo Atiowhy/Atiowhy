@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=yow+There+%F0%9F%91%8B%2C+I'm+Atio+Wahyudi+Saputra;Full+Stack+%26+Mobile+Developer;React+%7C+Next.js+%7C+Laravel+%7C+Flutter" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Hi+There+%F0%9F%91%8B%2C+I'm+Atio+Wahyudi+Saputra;Full+Stack+%26+Mobile+Developer;React+%7C+Next.js+%7C+Laravel+%7C+Flutter" alt="Typing SVG" />
 
 </div>
 
